@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All ai world's — Scopri le intelligenze artificiali</title>
+<style>
+:root{--bg:#090d1c;--panel:#141b31;--text:#f7f8ff;--muted:#aab4d0;--a:#7c5cff;--b:#16d9e3}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:radial-gradient(circle at 15% 0%,#25205b 0,transparent 32%),radial-gradient(circle at 90% 15%,#073d53 0,transparent 30%),var(--bg);color:var(--text)}
+header{padding:22px max(5vw,20px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18;position:sticky;top:0;background:#090d1ceF;backdrop-filter:blur(16px);z-index:2}
+.logo{font-weight:900;font-size:1.2rem;letter-spacing:-.7px}.logo span{color:var(--b)}nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:.94rem}
+main{max-width:1120px;margin:auto;padding:58px 22px 80px}.hero{text-align:center;padding:35px 0 42px}.eyebrow{color:var(--b);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.75rem}
+h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.02;letter-spacing:-3px;margin:18px 0;background:linear-gradient(100deg,#fff,#a99aff 48%,#55f2ed);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:1.08rem;max-width:650px;margin:0 auto 28px;line-height:1.6}
+.search{max-width:650px;margin:auto;display:flex;background:#fff;border-radius:16px;padding:7px;box-shadow:0 12px 50px #0005}.search input{flex:1;min-width:0;border:0;outline:0;padding:13px 15px;font-size:1rem;border-radius:12px}.search button{border:0;border-radius:12px;background:linear-gradient(110deg,var(--a),#4e8dff);color:white;padding:0 22px;font-weight:700;cursor:pointer}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:30px 0 18px}.section-head h2{margin:0;font-size:1.55rem}.section-head p{margin:5px 0 0;color:var(--muted);font-size:.9rem}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}.chip{border:1px solid #ffffff25;background:#ffffff0b;color:#dce2f8;padding:9px 14px;border-radius:999px;cursor:pointer}.chip.active,.chip:hover{background:#7560ed;border-color:#9787ff;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:16px}.card{background:linear-gradient(145deg,#19223c,#10172a);border:1px solid #ffffff16;border-radius:18px;padding:19px;transition:.2s;min-height:190px;display:flex;flex-direction:column}.card:hover{transform:translateY(-4px);border-color:#7c75ff88;box-shadow:0 14px 35px #0004}.icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.45rem;background:linear-gradient(135deg,#7c5cff44,#16d9e344);margin-bottom:13px}.card h3{margin:0 0 7px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.45;flex:1}.card a{display:inline-block;margin-top:16px;color:#75e8ef;text-decoration:none;font-weight:700;font-size:.9rem}.card a:hover{text-decoration:underline}
+.note{margin-top:30px;padding:17px 19px;border-radius:14px;background:#ffffff0a;border:1px solid #ffffff18;color:var(--muted);font-size:.88rem;line-height:1.5}.empty{color:var(--muted);grid-column:1/-1;padding:25px;text-align:center}footer{text-align:center;padding:28px;color:#8994b3;border-top:1px solid #ffffff16;font-size:.85rem}
+@media(max-width:600px){header{padding:17px 18px}nav{display:none}main{padding-top:35px}.hero{padding-top:18px}h1{letter-spacing:-1.5px}.search button{padding:0 14px}.section-head{display:block}}
+</style>
+</head>
+<body>
+<header><div class="logo">✦ ALL AI <span>WORLD'S</span></div><nav><a href="#catalogo">Catalogo</a><a href="#info">Info</a></nav></header>
+<main>
+<section class="hero">
+<div class="eyebrow">Il tuo mondo dell'intelligenza artificiale</div>
+<h1>Scopri cosa può fare l'AI.</h1>
+<p>Esplora strumenti di intelligenza artificiale per creare immagini, video, musica, testi e molto altro. Tutto in un unico posto.</p>
+<div class="search"><input id="search" type="search" placeholder="Cerca un'AI o una categoria…" aria-label="Cerca"><button id="searchBtn">Cerca</button></div>
+</section>
+<section id="catalogo">
+<div class="section-head"><div><h2>Esplora le AI</h2><p>Una raccolta iniziale di strumenti da scoprire.</p></div></div>
+<div class="filters" id="filters">
+<button class="chip active" data-cat="Tutte">Tutte</button><button class="chip" data-cat="Chat">Chat</button><button class="chip" data-cat="Immagini">Immagini</button><button class="chip" data-cat="Video">Video</button><button class="chip" data-cat="Musica">Musica</button><button class="chip" data-cat="Voce">Voce</button><button class="chip" data-cat="Programmazione">Programmazione</button>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+<section id="info" class="note"><strong>Nota:</strong> All ai world's è una directory indipendente. I collegamenti portano ai siti ufficiali degli strumenti; disponibilità, prezzi e funzioni possono cambiare. Alcuni servizi richiedono un account e possono avere limiti o piani a pagamento. Non è possibile garantire che questa raccolta includa ogni AI esistente.</section>
+</main>
+<footer>© 2026 All ai world's · Esplora, impara, crea.</footer>
+<script>
+const tools=[
+{name:"ChatGPT",cat:"Chat",icon:"💬",desc:"Assistente AI per domande, idee, scrittura e apprendimento.",url:"https://chatgpt.com/"},
+{name:"Google Gemini",cat:"Chat",icon:"✨",desc:"Assistente AI di Google per esplorare idee e lavorare con contenuti.",url:"https://gemini.google.com/"},
+{name:"Claude",cat:"Chat",icon:"🧠",desc:"Assistente AI utile per ragionare, scrivere e analizzare documenti.",url:"https://claude.ai/"},
+{name:"Microsoft Copilot",cat:"Chat",icon:"🚀",desc:"Assistente AI di Microsoft per domande e attività creative.",url:"https://copilot.microsoft.com/"},
+{name:"Perplexity",cat:"Chat",icon:"🔎",desc:"Motore di risposta AI per esplorare argomenti e fonti.",url:"https://www.perplexity.ai/"},
+{name:"Adobe Firefly",cat:"Immagini",icon:"🎨",desc:"Strumenti generativi per creare e modificare contenuti visivi.",url:"https://firefly.adobe.com/"},
+{name:"Leonardo AI",cat:"Immagini",icon:"🖼️",desc:"Piattaforma per generare immagini e risorse creative.",url:"https://leonardo.ai/"},
+{name:"Ideogram",cat:"Immagini",icon:"💡",desc:"Generazione di immagini con particolare attenzione al testo grafico.",url:"https://ideogram.ai/"},
+{name:"Midjourney",cat:"Immagini",icon:"🌌",desc:"Strumento di generazione artistica e visuale tramite AI.",url:"https://www.midjourney.com/"},
+{name:"Runway",cat:"Video",icon:"🎬",desc:"Strumenti AI per creare e modificare video.",url:"https://runwayml.com/"},
+{name:"Pika",cat:"Video",icon:"📹",desc:"Piattaforma creativa per generare video con AI.",url:"https://pika.art/"},
+{name:"Luma",cat:"Video",icon:"🌠",desc:"Strumenti AI per video e contenuti visuali.",url:"https://lumalabs.ai/"},
+{name:"Suno",cat:"Musica",icon:"🎵",desc:"Crea brani musicali partendo da idee e descrizioni.",url:"https://suno.com/"},
+{name:"Udio",cat:"Musica",icon:"🎧",desc:"Strumento AI per sperimentare e creare musica.",url:"https://www.udio.com/"},
+{name:"ElevenLabs",cat:"Voce",icon:"🎙️",desc:"Tecnologie vocali AI e strumenti per audio e doppiaggio.",url:"https://elevenlabs.io/"},
+{name:"GitHub Copilot",cat:"Programmazione",icon:"💻",desc:"Assistente AI per supportare la scrittura di codice.",url:"https://github.com/features/copilot"}
+];
+let category="Tutte";
+const grid=document.getElementById("grid"),search=document.getElementById("search");
+function render(){const q=search.value.trim().toLowerCase();const found=tools.filter(t=>(category==="Tutte"||t.cat===category)&&(`${t.name} ${t.cat} ${t.desc}`).toLowerCase().includes(q));grid.innerHTML=found.length?found.map(t=>`<article class="card"><div class="icon">${t.icon}</div><h3>${t.name}</h3><p>${t.desc}</p><a href="${t.url}" target="_blank" rel="noopener noreferrer">Visita il sito ufficiale ↗</a></article>`).join(""):'<div class="empty">Nessun risultato. Prova un altro nome o categoria.</div>'}
+document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{document.querySelector(".chip.active").classList.remove("active");b.classList.add("active");category=b.dataset.cat;render()}));
+search.addEventListener("input",render);document.getElementById("searchBtn").addEventListener("click",render);render();
+</script>
+</body></html>
